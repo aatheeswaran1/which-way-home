@@ -1,0 +1,3 @@
+# Raw catalogues (24MB). Download them again to rebuild stars.js / galaxies.js; see README.
+data/
+__pycache__/
